@@ -1,0 +1,17 @@
+{
+  "name": "lanntify-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Lanntify popular songs (MongoDB)",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.8.0"
+  }
+}
